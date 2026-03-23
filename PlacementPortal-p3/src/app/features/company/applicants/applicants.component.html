@@ -1,0 +1,33 @@
+<div class="page-card">
+  <h2>Applicants</h2>
+
+  <p class="helper-text"><a routerLink="/company/dashboard">Back to Dashboard</a></p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Student</th>
+        <th>CGPA</th>
+        <th>Job</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of applicants">
+        <td>{{ item.studentName }}</td>
+        <td>{{ item.cgpa }}</td>
+        <td>{{ item.jobRole }}</td>
+        <td><span class="status-chip">{{ item.status }}</span></td>
+        <td>
+          <button (click)="updateStatus(item.id, 'Shortlisted')">Shortlist</button>
+          <button (click)="updateStatus(item.id, 'Selected')">Select</button>
+          <button (click)="updateStatus(item.id, 'Rejected')">Reject</button>
+        </td>
+      </tr>
+      <tr *ngIf="applicants.length === 0">
+        <td colspan="5">No applicants yet for your jobs.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

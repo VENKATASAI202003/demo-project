@@ -1,0 +1,28 @@
+<div class="page-card wide-card">
+	<h2>Post Job</h2>
+	<p class="helper-text">Create a new job opening for students.</p>
+
+	<p class="helper-text"><a routerLink="/company/dashboard">Back to Dashboard</a></p>
+
+	<div class="form-block">
+		<label for="role">Job Role</label>
+		<input id="role" placeholder="Example: Frontend Developer" [(ngModel)]="job.role">
+	</div>
+
+	<div class="form-block">
+		<label for="ctc">CTC in LPA</label>
+		<input id="ctc" type="number" placeholder="Example: 6.5" [(ngModel)]="job.package">
+	</div>
+
+	<div class="form-block">
+		<label for="minCgpa">Minimum CGPA (Out of 10)</label>
+		<input id="minCgpa" type="number" placeholder="Example: 7.0" [(ngModel)]="job.eligibilityCgpa">
+	</div>
+
+	<div class="form-block">
+		<label for="description">Job Description</label>
+		<textarea id="description" placeholder="Mention skills, rounds, location, internship/full-time" [(ngModel)]="job.description"></textarea>
+	</div>
+
+	<button (click)="postJob()">Post Job</button>
+</div>

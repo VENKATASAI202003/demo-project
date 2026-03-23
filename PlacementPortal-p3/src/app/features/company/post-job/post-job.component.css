@@ -1,0 +1,52 @@
+.page-card {
+	max-width: 720px;
+	margin: 24px auto;
+	background: #ffffff;
+	border: 1px solid #e5e7eb;
+	border-radius: 14px;
+	box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+	padding: 20px;
+}
+
+.wide-card {
+	max-width: 760px;
+}
+
+h2 {
+	margin: 0 0 12px;
+}
+
+label {
+	display: block;
+	margin: 12px 0 6px;
+	font-weight: 600;
+}
+
+a {
+	color: #2563eb;
+	text-decoration: none;
+}
+
+input,
+textarea {
+	display: block;
+	width: 100%;
+	margin: 0;
+	padding: 10px;
+	border: 1px solid #d1d5db;
+	border-radius: 8px;
+}
+
+textarea {
+	min-height: 110px;
+}
+
+button {
+	margin-top: 16px;
+	padding: 10px 14px;
+	border: none;
+	border-radius: 8px;
+	background: #2563eb;
+	color: #fff;
+	cursor: pointer;
+}

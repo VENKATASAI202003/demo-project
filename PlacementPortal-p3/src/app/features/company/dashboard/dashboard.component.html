@@ -1,0 +1,15 @@
+<div class="dashboard-card">
+  <div class="header-row">
+    <h2>Company Dashboard</h2>
+    <button class="logout-btn" (click)="logout()">Logout</button>
+  </div>
+
+  <p>Welcome, {{ currentUser.name || 'Company' }}</p>
+
+  <p class="helper-text">Manage jobs and applicants from here.</p>
+
+  <nav aria-label="Company navigation">
+    <a routerLink="/company/post-job">Post Job</a>
+    <a routerLink="/company/applicants">View Applicants</a>
+  </nav>
+</div>

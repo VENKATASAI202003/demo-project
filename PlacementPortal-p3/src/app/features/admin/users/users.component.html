@@ -1,0 +1,52 @@
+<div class="page-card">
+  <h2>Users Management</h2>
+  <p class="helper-text">Manage Student and Company accounts separately.</p>
+
+  <p class="helper-text"><a routerLink="/admin/dashboard">Back to Dashboard</a></p>
+
+  <h3>Student Users</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Role</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let user of studentUsers">
+        <td>{{ user.name }}</td>
+        <td>{{ user.email }}</td>
+        <td>{{ user.role }}</td>
+        <td><button (click)="deleteUser(user.id)">Delete</button></td>
+      </tr>
+      <tr *ngIf="studentUsers.length === 0">
+        <td colspan="4">No student users found.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Company Users</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Role</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let user of companyUsers">
+        <td>{{ user.name }}</td>
+        <td>{{ user.email }}</td>
+        <td>{{ user.role }}</td>
+        <td><button (click)="deleteUser(user.id)">Delete</button></td>
+      </tr>
+      <tr *ngIf="companyUsers.length === 0">
+        <td colspan="4">No company users found.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

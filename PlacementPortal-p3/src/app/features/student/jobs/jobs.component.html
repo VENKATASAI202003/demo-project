@@ -1,0 +1,29 @@
+<div class="page-card">
+  <h2>Jobs</h2>
+
+  <p class="helper-text"><a routerLink="/student/dashboard">Back to Dashboard</a></p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Role</th>
+        <th>CTC (LPA)</th>
+        <th>Min CGPA (out of 10)</th>
+        <th>Description</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let job of visibleJobs">
+        <td>{{ job.role }}</td>
+        <td>{{ job.package }}</td>
+        <td>{{ job.eligibilityCgpa }}</td>
+        <td>{{ job.description }}</td>
+        <td><button (click)="apply(job.id)">Apply</button></td>
+      </tr>
+      <tr *ngIf="visibleJobs.length === 0">
+        <td colspan="5">You already applied to all available jobs.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

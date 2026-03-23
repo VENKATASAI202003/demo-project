@@ -1,0 +1,35 @@
+<div class="page-card">
+  <h2>Register</h2>
+  <p class="helper-text">Create a Student or Company account.</p>
+
+  <div class="form-block">
+    <label for="name">Full Name</label>
+    <input id="name" placeholder="Example: Rahul Sharma" [(ngModel)]="user.name">
+  </div>
+
+  <div class="form-block">
+    <label for="email">Email</label>
+    <input id="email" type="email" placeholder="Example: rahul@gmail.com" [(ngModel)]="user.email">
+  </div>
+
+  <div class="form-block">
+    <label for="password">Password</label>
+    <input id="password" type="password" placeholder="Minimum 6 characters" [(ngModel)]="user.password">
+  </div>
+
+  <div class="form-block">
+    <label for="role">Role</label>
+    <select id="role" [(ngModel)]="user.role">
+      <option>Student</option>
+      <option>Company</option>
+    </select>
+  </div>
+
+  <p class="helper-text">Choose Student if you want to apply for jobs, Company if you want to post jobs.</p>
+
+  <div class="action-row">
+    <button (click)="register()">Register</button>
+  </div>
+
+  <p class="helper-text"><a routerLink="/">Back to Login</a></p>
+</div>

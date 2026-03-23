@@ -1,0 +1,19 @@
+<div class="dashboard-card">
+	<div class="header-row">
+		<h2>Admin Dashboard</h2>
+		<button class="logout-btn" (click)="logout()">Logout</button>
+	</div>
+
+	<p class="helper-text">Monitor students, companies, jobs, and applications.</p>
+
+	<div class="stats-grid">
+		<div class="stat-box">Students: {{ studentsCount }}</div>
+		<div class="stat-box">Companies: {{ companiesCount }}</div>
+		<div class="stat-box">Jobs: {{ jobsCount }}</div>
+		<div class="stat-box">Applications: {{ applicationsCount }}</div>
+	</div>
+
+	<nav aria-label="Admin navigation">
+		<a routerLink="/admin/users">Manage Users</a>
+	</nav>
+</div>

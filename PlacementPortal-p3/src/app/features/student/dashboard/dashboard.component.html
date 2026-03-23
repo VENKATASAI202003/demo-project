@@ -1,0 +1,14 @@
+<div class="dashboard-card">
+  <div class="header-row">
+    <h2>Student Dashboard</h2>
+    <button class="logout-btn" (click)="logout()">Logout</button>
+  </div>
+
+  <p>Welcome, {{ currentUser.name || 'Student' }}</p>
+
+  <nav aria-label="Student navigation">
+    <a routerLink="/student/profile">Profile</a>
+    <a routerLink="/student/jobs">Jobs</a>
+    <a routerLink="/student/applications">My Applications</a>
+  </nav>
+</div>

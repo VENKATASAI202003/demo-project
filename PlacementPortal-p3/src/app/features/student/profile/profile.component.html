@@ -1,0 +1,31 @@
+<div class="page-card">
+	<h2>Student Profile</h2>
+
+	<p class="helper-text"><a routerLink="/student/dashboard">Back to Dashboard</a></p>
+
+	<div *ngIf="!isEditMode" class="profile-view">
+		<h3>Saved Profile Details</h3>
+		<p><strong>Email:</strong> {{ profile.email }}</p>
+		<p><strong>Branch:</strong> {{ profile.branch }}</p>
+		<p><strong>CGPA:</strong> {{ profile.cgpa }}</p>
+		<p><strong>Skills:</strong> {{ profile.skills }}</p>
+		<button (click)="editProfile()">Edit Profile</button>
+	</div>
+
+	<div *ngIf="isEditMode">
+		<h3>Update Profile</h3>
+		<label for="email">Email</label>
+		<input id="email" placeholder="Email" [(ngModel)]="profile.email" readonly>
+
+		<label for="branch">Branch / Department</label>
+		<input id="branch" placeholder="Example: CSE, ECE, IT" [(ngModel)]="profile.branch">
+
+		<label for="cgpa">CGPA (Out of 10)</label>
+		<input id="cgpa" type="number" placeholder="Example: 7.5" [(ngModel)]="profile.cgpa">
+
+		<label for="skills">Skills</label>
+		<input id="skills" placeholder="Example: Java, Angular, SQL" [(ngModel)]="profile.skills">
+
+		<button (click)="saveProfile()">Save Profile</button>
+	</div>
+</div>

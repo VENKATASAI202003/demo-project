@@ -1,0 +1,25 @@
+<div class="page-card">
+  <h2>My Applications</h2>
+
+  <p class="helper-text"><a routerLink="/student/dashboard">Back to Dashboard</a></p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Job Role</th>
+        <th>Status</th>
+        <th>Applied Date</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of applications">
+        <td>{{ item.jobRole }}</td>
+        <td><span class="status-chip">{{ item.status }}</span></td>
+        <td>{{ item.appliedDate | date:'medium' }}</td>
+      </tr>
+      <tr *ngIf="applications.length === 0">
+        <td colspan="3">No applications found.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
